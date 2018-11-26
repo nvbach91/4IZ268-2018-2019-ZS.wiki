@@ -3,3 +3,9 @@
 * [CV03 2018-10-05](https://goo.gl/54Nogo)
 * CV04 2018-10-12 - odpadlo
 * [CV05 2018-10-19](https://goo.gl/885KCg)
+* [CV06 2018-10-26](https://goo.gl/hBvo9B)
+* [CV07 2018-11-02](https://goo.gl/kHSzzR)
+* [CV08 2018-11-09](https://goo.gl/x3CNgU)
+* CV09 2018-11-16 - odpadlo
+* [CV10 2018-11-23](https://goo.gl/9GoNX2)
+* [CV11 2018-11-30](https://goo.gl/HSSYvc)
