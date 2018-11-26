@@ -9,3 +9,4 @@
 * CV09 2018-11-16 - odpadlo
 * [CV10 2018-11-23](https://goo.gl/9GoNX2)
 * [CV11 2018-11-30](https://goo.gl/HSSYvc)
+* [CV12 2018-12-07](https://goo.gl/ZVh8W4)
