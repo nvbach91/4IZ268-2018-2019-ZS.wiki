@@ -1,1 +1,1 @@
-[MEDIUM - A bit fat arrow](https://medium.com/front-end-weekly/es6-cool-stuffs-a-big-fat-arrow-c01e3d7b5357)
+[MEDIUM - A big fat arrow](https://medium.com/front-end-weekly/es6-cool-stuffs-a-big-fat-arrow-c01e3d7b5357)
