@@ -1,4 +1,5 @@
 ## Návod pro rozchození externí RestDB pro vytváření a načítání custom dat
+**Tento návod slouží pro potřebu hostování aplikačních dat na externím serveru, na který je možný zavolat pro získávání či manipulaci s těmito daty**.
 - Zajděte na **https://restdb.io/signup/** a přihlášte se přes Google+.
 - Na **https://restdb.io/account/databases/** si poté založte Databázi (Create New) s vhodným názvem pro váš projekt.
 - Klikněte na **Settings** vytvořené databáze a vyberte záložku API.
@@ -18,7 +19,8 @@
   - do pole **name** zadáte **Yellow Coat**, 
   - do pole **price** zadáte **1500** a 
   - do pole **sizes** zadáte JSON array **[35, 36, 37, 38]** 
-- Po skončení zadávání dat přejděte ještě jednou do settings pod touto kolekcí a klikněte na záložku **API docs** a pod záložku **JavaScript** najdete **kódy pro použití** (načítání produktů, přidávání produktu, aktualizace produktu a smazání produktu) ve vašem projektu.
+- Po skončení zadávání dat přejděte ještě jednou do settings pod touto kolekcí a klikněte na záložku **API docs** a pod záložku **JavaScript** najdete **AJAX kódy pro další použití** (načítání produktů, přidávání produktu, aktualizace produktu a smazání produktu) ve vašem projektu.
 - Vyzkoušejte zadat uvedený URL (vypadá takto: https://xxx-1234.restdb.io/rest/products) do prohlížeče a zkontrolujte, zda se vám načetla ta tada, která jste zadali v předchozích krocích.
-- Také **vyzkoušejte kód, který vám poskytnula tato služba v předchozím kroku**. Pozor, před použitím je potřeba do tohoto kódu **zadat API key**, které jste vytvořili na začátku tohoto návodu.
+- Také **vyzkoušejte AJAX kód, který vám poskytnula tato služba v předchozím kroku**. Pozor, před použitím je potřeba do tohoto kódu **zadat API key**, které jste vytvořili na začátku tohoto návodu.
+- Také zkuste přidat nový záznam (produkt) do vaší kolekce a načíst je přes AJAX kód znova. V nově načtených datech by měla být přidán tento nový záznam.
 
