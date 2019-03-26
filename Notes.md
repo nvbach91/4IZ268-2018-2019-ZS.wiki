@@ -82,8 +82,6 @@ var parseHtmlReceiptToText = function () {
         line = line.replace('€', 'E');
         return App.removeDiacritics(line);
     }).join('\n');
-    //console.log(text);
-    var intentWindow = window.open('ethereal://gokasa-print?data=' + encodeURIComponent(text + '\n\n'));
-    intentWindow.close();
+    console.log(text);
 };
 ```
