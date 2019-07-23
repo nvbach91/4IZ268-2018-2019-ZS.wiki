@@ -3,7 +3,7 @@ When your Pull Request stays hanging for long enough, you or your collaborators 
 
 ### 1. Pull the main branch (in this case: master) to your feature branch
 ```bash
-git checkout feature-branch
+git checkout your-feature-branch
 git pull origin master
 ```
 
@@ -18,7 +18,7 @@ git comit -m "PR merge conflict resolved"
 
 ### 4. Push the changes to your feature branch
 ```bash
-git push origin <feature-branch-name>
+git push origin your-feature-branch
 ```
 
 ### 5. Check your pull request and confirm that the conflict is gone
