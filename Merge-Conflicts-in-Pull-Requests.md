@@ -1,0 +1,25 @@
+# Resolving merge conflicts in Pull Requests
+Steps to fix merge conflicts in pull requests
+
+### 1. Pull the main branch (in this case: master) to your feature branch
+```bash
+git checkout feature-branch
+git pull origin master
+```
+
+### 2. Edit the files to resolve the conflicts
+Use your favorite editor to do so. I recommend Visual Studio Code where you can compare current changes vs incoming changes, accept one or both of them.
+
+### 3. Commit the changes
+```bash
+git add .
+git comit -m "PR merge conflict resolved"
+```
+
+### 4. Push the changes to your feature branch
+```bash
+git push origin <feature-branch-name>
+```
+
+### 5. Check your pull request and confirm that the conflict is gone
+Now your PR can be merged
