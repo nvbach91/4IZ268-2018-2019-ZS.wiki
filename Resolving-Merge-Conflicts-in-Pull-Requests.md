@@ -1,5 +1,5 @@
-# Resolving merge conflicts in Pull Requests
-Steps to fix merge conflicts in pull requests
+# Resolving Merge Conflicts in Pull Requests
+When your Pull Request stays hanging for long enough, you or your collaborators might "skip the queues" and be ahead, leaving it in a merge conflict situation. This happens if they happen to edit a file that is also edited in your PR. The following steps will help you overcome this issue.
 
 ### 1. Pull the main branch (in this case: master) to your feature branch
 ```bash
